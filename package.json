@@ -23,7 +23,7 @@
     "perf:rewards": "node tests/fixtures/perfRewards.js"
   },
   "dependencies": {
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "body-parser": "^2.4.0",
     "cookie-parser": "^1.4.7",
     "debug": "^4.4.3",
